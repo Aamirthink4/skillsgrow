@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const t=document.querySelectorAll(".counter-number");let n=!1;new IntersectionObserver(e=>{!e[0].isIntersecting||n||(n=!0,t.forEach(e=>{const t=+e.getAttribute("data-target");let n=0;const r=()=>{n<t?(n++,e.innerText=n,setTimeout(r,20)):e.innerText=t};r()}))}).observe(document.querySelector(".counters-section"))});
